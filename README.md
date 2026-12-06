@@ -109,10 +109,11 @@ An AI-powered crypto intelligence platform built for the **Bitget AI × Crypto T
 
 <!-- PROJECTS:START -->
 
-_Automatically synced from 14 public repositories._
+_Automatically synced from 15 public repositories._
 
 | Project | Description | Language | Stars | Updated |
 | :---: | :---: | :---: | :---: | :---: |
+| [quby-sticker-kit](https://github.com/newidu/quby-sticker-kit) | Open-source project by Newidu. | — | 0 | 2026-12-06 |
 | [My-Video-Agent](https://github.com/newidu/My-Video-Agent) | Open-source project by Newidu. | HTML | 0 | 2026-11-02 |
 | [video-agent](https://github.com/newidu/video-agent) | Open-source project by Newidu. | JavaScript | 0 | 2026-11-01 |
 | [tg-bot](https://github.com/newidu/tg-bot) | Open-source project by Newidu. | — | 0 | 2026-10-24 |
