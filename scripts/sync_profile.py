@@ -12,6 +12,22 @@ README = Path(__file__).resolve().parents[1] / "README.md"
 START = "<!-- PROJECTS:START -->"
 END = "<!-- PROJECTS:END -->"
 
+# Better descriptions for repositories whose GitHub metadata is blank or too generic.
+# Descriptions are deliberately factual; forks and empty repositories are labelled clearly.
+DESCRIPTION_OVERRIDES = {
+    "deepseek-harness": "Fork of DeepSeek AI's plugin-based agent harness; the upstream project is maintained by DeepSeek AI.",
+    "gemini-safe-mcp": "Experimental Python MCP workspace server with scoped file tools and local shell-command execution.",
+    "v2ray-nodejs": "Node.js WebSocket proxy service with VLESS/Trojan protocol handling and subscription output.",
+    "v2ray-nodejs-v2": "Second-generation Node.js V2Ray WebSocket service with an admin dashboard and traffic monitoring.",
+    "ssh-vpn-nodejs": "Node.js SSH VPN server with an administration dashboard and session/traffic monitoring.",
+    "voice-stt-api": "Python speech-to-text API for voice notes, using FFmpeg-based audio processing.",
+    "video-agent": "Windows-first Electron AI canvas video editor with FFmpeg/FFprobe integration.",
+    "My-Video-Agent": "Modular AI video editor source split into UI, editor/canvas runtime, agent tools, and a preserved skill pack.",
+    "quby-sticker-kit": "Curated catalog of 136 QUBY sticker previews with emoji mappings, pack metadata, and developer examples.",
+    "live-strem": "Empty repository — no source files have been published yet.",
+    "tg-bot": "Repository initialized, but no implementation files have been published yet.",
+}
+
 
 def github_get(url: str):
     request = urllib.request.Request(
@@ -57,7 +73,7 @@ def render(repositories: list[dict]) -> str:
     for repo in repositories:
         name = cell(repo.get("name", "project"))
         url = repo.get("html_url", f"https://github.com/{PROFILE_USER}/{name}")
-        description = cell(repo.get("description") or "Open-source project by Newidu.")
+        description = cell(DESCRIPTION_OVERRIDES.get(repo.get("name")) or repo.get("description") or "Open-source project by Newidu.")
         language = cell(repo.get("language") or "—")
         stars = int(repo.get("stargazers_count") or 0)
         updated = str(repo.get("updated_at") or "")[:10] or "—"
