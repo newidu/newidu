@@ -7,6 +7,7 @@
 ### PROGRAMMER · SECURITY · AI · AGENTS · CRYPTO
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-newidu.netlify.app-f4f4f2?style=for-the-badge&logo=googlechrome&logoColor=0a0a0a)](https://newidu.netlify.app/)
+[![Projects](https://img.shields.io/badge/PROJECTS-31%20PROJECTS-f4f4f2?style=for-the-badge&logo=github&logoColor=0a0a0a)](PORTFOLIO.md)
 [![GitHub](https://img.shields.io/badge/GITHUB-@newidu-f4f4f2?style=for-the-badge&logo=github&logoColor=0a0a0a)](https://github.com/newidu)
 [![X](https://img.shields.io/badge/X-@NewiduSapumal-f4f4f2?style=for-the-badge&logo=x&logoColor=0a0a0a)](https://x.com/NewiduSapumal)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-@Newidu-f4f4f2?style=for-the-badge&logo=telegram&logoColor=0a0a0a)](https://t.me/Newidu)
@@ -42,9 +43,9 @@ I share my work publicly on GitHub, including AI agents, messaging tools, speech
 
 <div align="center">
 
-| `14+` | `06` | `24/7` |
+| `31` | `15` | `16` |
 | :---: | :---: | :---: |
-| PUBLIC REPOS | DISCIPLINES | BUILDING |
+| PROJECT REPOSITORIES | PUBLIC PROJECTS | PRIVATE PROJECTS |
 
 </div>
 
@@ -96,16 +97,26 @@ An AI-powered crypto intelligence platform built for the **Bitget AI × Crypto T
 
 </div>
 
-### OTHER RECEIPTS
+### MORE PUBLIC BUILDS
 
-`02` [ssh-vpn-nodejs](https://github.com/newidu/ssh-vpn-nodejs) · SSH / VPN / NODE  
-`03` [v2ray-nodejs](https://github.com/newidu/v2ray-nodejs) · V2RAY / HTML  
-`04` [v2ray-nodejs-v2](https://github.com/newidu/v2ray-nodejs-v2) · V2RAY / JAVASCRIPT  
-`05` [live-strem](https://github.com/newidu/live-strem) · LIVE STREAMING  
-`06` [deepseek-web2api-tgbot](https://github.com/newidu/deepseek-web2api-tgbot) · AI / TELEGRAM / JAVASCRIPT  
-`07` [gemini-safe-mcp](https://github.com/newidu/gemini-safe-mcp) · AI / MCP / PYTHON
+`02` [My-Video-Agent](https://github.com/newidu/My-Video-Agent) · MODULAR AI VIDEO EDITOR  
+`03` [video-agent](https://github.com/newidu/video-agent) · WINDOWS / ELECTRON / AI VIDEO  
+`04` [xapiweb](https://github.com/newidu/xapiweb) · PYTHON / X WEB API CLIENT  
+`05` [voice-stt-api](https://github.com/newidu/voice-stt-api) · PYTHON / SPEECH-TO-TEXT  
+`06` [whatsapp-php](https://github.com/newidu/whatsapp-php) · PHP / WHATSAPP WEB BOT  
+`07` [deepseek-web2api-tgbot](https://github.com/newidu/deepseek-web2api-tgbot) · AI / TELEGRAM AUTOMATION  
+`08` [gemini-safe-mcp](https://github.com/newidu/gemini-safe-mcp) · PYTHON / MCP WORKSPACE SERVER  
+`09` [ssh-vpn-nodejs](https://github.com/newidu/ssh-vpn-nodejs) · NODE.JS / SSH VPN ADMIN  
+`10` [v2ray-nodejs](https://github.com/newidu/v2ray-nodejs) · NODE.JS / V2RAY WEBSOCKET  
+`11` [v2ray-nodejs-v2](https://github.com/newidu/v2ray-nodejs-v2) · V2RAY / ADMIN DASHBOARD  
+`12` [quby-sticker-kit](https://github.com/newidu/quby-sticker-kit) · STICKER CATALOG / JSON  
+`13` [deepseek-harness](https://github.com/newidu/deepseek-harness) · UPSTREAM FORK / AGENT HARNESS  
+
+[Explore the full project catalog, including private work and project status →](PORTFOLIO.md)
 
 ## PROJECT INDEX — AUTO-SYNCED
+
+This table automatically tracks all 15 public project repositories. The [full portfolio](PORTFOLIO.md) also records private projects without exposing their source code.
 
 <!-- PROJECTS:START -->
 
@@ -148,7 +159,7 @@ I am currently working on AI agents, MCP tools, cybersecurity research, automati
 
 </div>
 
-- **Open-source builder:** 14 public repositories currently synced to this profile.
+- **Open-source builder:** 15 public project repositories are synced to this profile; 16 additional private repositories are cataloged separately.
 - **AI and crypto innovation:** TrendOracle Labs was built for the Bitget AI × Crypto Trading Hackathon.
 - **Community signal:** xapiweb has a public star from the GitHub community.
 - **Automation enabled:** the project index syncs automatically through GitHub Actions.
