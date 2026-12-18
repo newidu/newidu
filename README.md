@@ -120,25 +120,26 @@ This table automatically tracks all 15 public project repositories. The [full po
 
 <!-- PROJECTS:START -->
 
-_Automatically synced from 15 public project repositories._
+_Automatically synced from 16 public repositories._
 
 | Project | Description | Language | Stars | Updated |
 | :---: | :---: | :---: | :---: | :---: |
-| [quby-sticker-kit](https://github.com/newidu/quby-sticker-kit) | 136 QUBY sticker previews with emoji mappings, pack metadata and developer examples. | — | 0 | 2026-12-06 |
-| [My-Video-Agent](https://github.com/newidu/My-Video-Agent) | Modular AI video editor source with separated UI, editor runtime, agent tools and preserved skills. | HTML | 0 | 2026-11-02 |
-| [video-agent](https://github.com/newidu/video-agent) | Windows-first Electron AI canvas video editor with FFmpeg support. | JavaScript | 0 | 2026-11-01 |
-| [tg-bot](https://github.com/newidu/tg-bot) | Empty repository — no implementation files published yet. | — | 0 | 2026-10-24 |
-| [gemini-safe-mcp](https://github.com/newidu/gemini-safe-mcp) | Experimental Python MCP workspace server with file tools and local shell-command execution. | Python | 0 | 2026-10-21 |
-| [whatsapp-php](https://github.com/newidu/whatsapp-php) | Pure-PHP WhatsApp Web bot with QR login, pairing-code login and a web launcher. | PHP | 0 | 2026-10-21 |
-| [xapiweb](https://github.com/newidu/xapiweb) | Zero-dependency Python client for X web APIs with structured responses and write verification. | Python | 1 | 2026-10-14 |
-| [voice-stt-api](https://github.com/newidu/voice-stt-api) | Python speech-to-text API for voice notes with FFmpeg-based audio processing. | Python | 0 | 2026-10-13 |
-| [deepseek-web2api-tgbot](https://github.com/newidu/deepseek-web2api-tgbot) | Telegram agent bot built around a DeepSeek web-app session and automation tools. | JavaScript | 0 | 2026-09-18 |
-| [deepseek-harness](https://github.com/newidu/deepseek-harness) | Fork of DeepSeek AI’s plugin-based agent harness; upstream project by DeepSeek AI. | — | 0 | 2026-08-17 |
-| [TrendOracle-Labs](https://github.com/newidu/TrendOracle-Labs) | AI-powered crypto intelligence platform built for the Bitget AI x Crypto Trading Hackathon. | Python | 0 | 2026-06-18 |
-| [live-strem](https://github.com/newidu/live-strem) | Empty repository — no source files published yet. | — | 0 | 2026-05-07 |
-| [v2ray-nodejs](https://github.com/newidu/v2ray-nodejs) | Node.js WebSocket proxy service with VLESS/Trojan handling and subscription output. | HTML | 0 | 2026-05-03 |
-| [ssh-vpn-nodejs](https://github.com/newidu/ssh-vpn-nodejs) | Node.js SSH VPN server with an administration dashboard and session monitoring. | HTML | 0 | 2026-04-18 |
-| [v2ray-nodejs-v2](https://github.com/newidu/v2ray-nodejs-v2) | Second-generation Node.js V2Ray service with an admin dashboard and traffic monitoring. | JavaScript | 0 | 2026-04-18 |
+| [portfolio](https://github.com/newidu/portfolio) | Open-source project by Newidu. | HTML | 0 | 2026-12-18 |
+| [quby-sticker-kit](https://github.com/newidu/quby-sticker-kit) | Curated catalog of 136 QUBY sticker previews with emoji mappings, pack metadata, and developer examples. | — | 0 | 2026-12-06 |
+| [My-Video-Agent](https://github.com/newidu/My-Video-Agent) | Modular AI video editor source split into UI, editor/canvas runtime, agent tools, and a preserved skill pack. | HTML | 0 | 2026-11-02 |
+| [video-agent](https://github.com/newidu/video-agent) | Windows-first Electron AI canvas video editor with FFmpeg/FFprobe integration. | JavaScript | 0 | 2026-11-01 |
+| [tg-bot](https://github.com/newidu/tg-bot) | Repository initialized, but no implementation files have been published yet. | — | 0 | 2026-10-24 |
+| [gemini-safe-mcp](https://github.com/newidu/gemini-safe-mcp) | Experimental Python MCP workspace server with scoped file tools and local shell-command execution. | Python | 0 | 2026-10-21 |
+| [whatsapp-php](https://github.com/newidu/whatsapp-php) | Simple PHP WhatsApp Web bot with QR login and web launcher | PHP | 0 | 2026-10-21 |
+| [xapiweb](https://github.com/newidu/xapiweb) | xapiweb is a zero-dependency Python client library for web API operations on X (Twitter). It does not require an OAuth application, and it reuses your browser session. | Python | 1 | 2026-10-14 |
+| [voice-stt-api](https://github.com/newidu/voice-stt-api) | Python speech-to-text API for voice notes, using FFmpeg-based audio processing. | Python | 0 | 2026-10-13 |
+| [deepseek-web2api-tgbot](https://github.com/newidu/deepseek-web2api-tgbot) | deepseek-web2api-tgbot is a Telegram bot that sits on top of the DeepSeek web app — it's not built on the paid developer platform: it signs in with your own browser session… | JavaScript | 0 | 2026-09-18 |
+| [deepseek-harness](https://github.com/newidu/deepseek-harness) | Fork of DeepSeek AI's plugin-based agent harness; the upstream project is maintained by DeepSeek AI. | — | 0 | 2026-08-17 |
+| [TrendOracle-Labs](https://github.com/newidu/TrendOracle-Labs) | AI-Powered Crypto Intelligence Platform built for the Bitget AI x Crypto Trading Hackathon. | Python | 0 | 2026-06-18 |
+| [live-strem](https://github.com/newidu/live-strem) | Empty repository — no source files have been published yet. | — | 0 | 2026-05-07 |
+| [v2ray-nodejs](https://github.com/newidu/v2ray-nodejs) | Node.js WebSocket proxy service with VLESS/Trojan protocol handling and subscription output. | HTML | 0 | 2026-05-03 |
+| [ssh-vpn-nodejs](https://github.com/newidu/ssh-vpn-nodejs) | Node.js SSH VPN server with an administration dashboard and session/traffic monitoring. | HTML | 0 | 2026-04-18 |
+| [v2ray-nodejs-v2](https://github.com/newidu/v2ray-nodejs-v2) | Second-generation Node.js V2Ray WebSocket service with an admin dashboard and traffic monitoring. | JavaScript | 0 | 2026-04-18 |
 
 <!-- PROJECTS:END -->
 
